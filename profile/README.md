@@ -18,7 +18,7 @@ Remote MCP servers you add to Claude as custom connectors. Addresses and setup s
 
 These run on Cloudflare in their own accounts. Three of them started on Bubble® and were moved with App Mover, our DIY migration of a Bubble app to the customer's own Cloudflare account.
 
-- **SharehouseHub:** a live share housing platform for Australia, cut over from Bubble on 20 Nov 2026 with 7,999 of 7,999 records verified. Case study: https://redcenterstudio.com/work/sharehousehub/
+- **SharehouseHub:** a live share housing platform for Australia ([sharehousehub.com.au](https://www.sharehousehub.com.au)), cut over from Bubble on 20 Nov 2026 with 7,999 of 7,999 records verified. Case study: https://redcenterstudio.com/work/sharehousehub/
 - **TradeCatcher:** missed-call text-back, photo job intake and AI quote drafting for Australian trades businesses, moved on 23 and 24 Nov 2026 (home page HTML time to first byte 360 ms on Bubble, 101.3 ms on Cloudflare; 4,070 of 4,070 records verified). Sign-in email now goes out through Cloudflare. Case study: https://redcenterstudio.com/work/tradecatcher/
 - **MyCircleHub:** a private social app for families and small groups, live on its own domain on Cloudflare. It was moved without its data because the source app had no Data API. Case study: https://redcenterstudio.com/work/mycirclehub/
 
