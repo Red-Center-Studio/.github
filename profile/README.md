@@ -47,3 +47,15 @@ PreStart, CatchDesk, StockRoom and Sharehouse Manager started on Bubble and now 
 A GEO audit and a single point of failure scanner: https://redcenterstudio.com/tools/
 
 Bubble is a registered trademark of Bubble Group, Inc. Red Center Studio is not affiliated with, endorsed by or certified by Bubble or Anthropic. Cloudflare and Workers are trademarks of Cloudflare, Inc.
+
+
+### One plugin for every agent
+
+Our MCP servers are packaged for agents that support plugins, not just connectors. One install brings in all eight servers with the OAuth configuration already declared, and no client secret in the repository:
+
+- Google Antigravity: `agy plugin install red-center-studio@antigravity-plugins-partners`
+- OpenCode, Cursor and any MCP client: copy the `mcp` block from `opencode.json.example`
+
+Repository: https://github.com/Red-Center-Studio/red-center-studio-plugin
+
+Also published: the MCP registry entries in `servers/` of this repository, and the Apify actors at https://apify.com/redcenterstudio
