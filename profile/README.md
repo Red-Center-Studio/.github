@@ -12,7 +12,7 @@ Remote MCP servers you add to Claude as custom connectors. Addresses and setup s
 - **Site Watch:** website monitoring for domain and certificate expiry, DNS and email records, AI crawler access and uptime. https://redcenterstudio.com/sitewatch/
 - **VaultSheet:** fills security questionnaires from answers your team approved, word for word. https://redcenterstudio.com/vaultsheet/
 - **Free website checks:** GEO audit, domain health, AI crawler access, single point of failure scan and Bubble® error decoder, no sign-in. https://redcenterstudio.com/claude-connectors/website-checks/
-- **Bubble to Cloudflare App & Data Migrator:** moves a Bubble app's UI, backend, D1 database, and R2 files into your own Cloudflare account, with a free audit and 5-page preview (Small $159, Standard $299, Large $389, Developer mode $45 USD; data-only passes from $39 USD; done-for-you from $899 USD). Sign-in email goes through Cloudflare by default, and service keys are optional. https://redcenterstudio.com/app-mover/ and https://redcenterstudio.com/app-mover/?tab=data#run
+- **Bubble to Cloudflare App & Data Migrator:** moves a Bubble app's UI, backend, D1 database, and R2 files into your own Cloudflare account, with a free audit and 5-page preview. The App Mover kit is free for apps up to 25 pages and $49.99 USD once for 26 to 100 pages. Prefer it done for you? From $199 USD after a free quote. Free data trial: up to 5,000 records and 1 GB of files, once per app. Sign-in email goes through Cloudflare by default, and service keys are optional. https://redcenterstudio.com/app-mover/ and https://redcenterstudio.com/app-mover/?tab=data#run
 
 ### Systems we built and run
 
